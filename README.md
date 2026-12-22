@@ -2,7 +2,11 @@
   <img src="assets/logo.svg" width="250" alt="WorldFlow">
 </p>
 
-<h1 align="center">WorldFlow: Joint Video and 3D Motion Prediction<br>via Large-Scale Pretraining<br><small>ICLR 2027*</small></h1>
+<h1 align="center">WorldFlow: Joint Video and 3D Motion Prediction<br>via Large-Scale Pretraining</h1>
+
+<p align="center">
+  <img src="iclr-2027.png" width="152" alt="ICLR 2027">
+</p>
 
 <p align="center">
   <a href="https://en.roboscience.co/">
@@ -12,8 +16,6 @@
 
 <p align="center">
   <a href="https://arxiv.org/pdf/2610.39278"><img src="assets/paper-badge.svg" width="136" height="28" alt="arXiv Paper"></a>
-  &nbsp;
-  <a href="https://iclr.cc/"><img src="https://img.shields.io/badge/ICLR-2027%2A-b31b1b" alt="ICLR 2027*"></a>
   &nbsp;
   <a href="https://worldflow-rbs.github.io/"><img src="assets/project-page.svg" width="144" height="28" alt="Project Page"></a>
 </p>
