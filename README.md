@@ -18,6 +18,12 @@
   <a href="https://arxiv.org/pdf/2610.39278"><img src="assets/paper-badge.svg" width="136" height="28" alt="arXiv Paper"></a>
   &nbsp;
   <a href="https://worldflow-rbs.github.io/"><img src="assets/project-page.svg" width="144" height="28" alt="Project Page"></a>
+  &nbsp;
+  <a href="https://huggingface.co/datasets/rbs-worldmodel/WorldFlow-Training-Data"><img src="assets/hf-data.svg" width="84" height="28" alt="Hugging Face Data"></a>
+  &nbsp;
+  <a href="https://huggingface.co/datasets/rbs-worldmodel/WorldFlowBench"><img src="assets/hf-benchmark.svg" width="134" height="28" alt="Hugging Face Benchmark"></a>
+  &nbsp;
+  <a href="https://huggingface.co/rbs-worldmodel/WorldFlow"><img src="assets/hf-model.svg" width="94" height="28" alt="Hugging Face Model"></a>
 </p>
 
 <p align="center"><b>Imagine the Future. Predict Its Motion.</b></p>
@@ -93,13 +99,11 @@ See Section 4 of the [paper](https://arxiv.org/pdf/2610.39278) for the complete 
 ## Release Plan
 
 - [x] Paper, project introduction, and visual assets
-- [ ] Model implementation and inference examples
-- [ ] Model checkpoints and download instructions
+- [x] [Model implementation](src/worldflow/models/) and [inference examples](docs/inference.md)
+- [x] [WorldFlow model weights](https://huggingface.co/rbs-worldmodel/WorldFlow)
 - [ ] Training code and reproducible configurations
-- [ ] Data preparation tools and WorldFlowBench evaluation tools
-- [ ] Dataset and benchmark download instructions
-
-Release links and executable instructions will be added when the corresponding artifacts become available.
+- [x] [Trajectory evaluation tools](docs/evaluation.md)
+- [x] [Training data](https://huggingface.co/datasets/rbs-worldmodel/WorldFlow-Training-Data) and [WorldFlowBench](https://huggingface.co/datasets/rbs-worldmodel/WorldFlowBench)
 
 ## Citation
 
@@ -121,7 +125,7 @@ If you find this work useful, please cite:
 
 WorldFlow builds on [NVIDIA Cosmos](https://github.com/NVIDIA/cosmos) and [Cosmos Framework](https://github.com/NVIDIA/cosmos-framework). We thank the developers and dataset contributors supporting this research.
 
-Third-party code, pretrained models, and datasets retain their respective licenses and access conditions. Licenses for the upcoming WorldFlow code, checkpoints, and data releases will be announced with those releases. This initial repository does not grant a new license for third-party materials.
+Third-party code, pretrained models, and datasets retain their respective licenses and access conditions. See [LICENSE](LICENSE) and [NOTICE](NOTICE) for the code and the linked Hugging Face repositories for model and dataset terms.
 
 ---
 
